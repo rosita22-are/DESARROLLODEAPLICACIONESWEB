@@ -1,0 +1,470 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Presentación académica del proyecto Sistema de Gestión de Ventas.">
+    <title>Sistema de Gestión de Ventas | Proyecto académico</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --azul: #173b5e;
+            --azul-claro: #eaf2f8;
+            --naranja: #e6a23c;
+            --texto: #293746;
+            --fondo: #f4f7fa;
+            --blanco: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--texto);
+            background: var(--fondo);
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 55px 20px;
+            text-align: center;
+            color: var(--blanco);
+            background: linear-gradient(135deg, #173b5e, #2d668f);
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: clamp(2rem, 5vw, 2.8rem);
+        }
+
+        header p {
+            max-width: 720px;
+            margin: auto;
+            font-size: 1.05rem;
+        }
+
+        nav {
+            background: #102d49;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+            padding: 9px 15px;
+            color: var(--blanco);
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            color: #182b3d;
+            background: var(--naranja);
+        }
+
+        main {
+            width: min(1100px, 92%);
+            margin: 32px auto;
+        }
+
+        section,
+        aside {
+            margin-bottom: 25px;
+            padding: 30px;
+            background: var(--blanco);
+            border-radius: 12px;
+            box-shadow: 0 3px 14px rgba(20, 45, 70, 0.07);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: var(--azul);
+            font-size: 1.7rem;
+        }
+
+        h3 {
+            margin-bottom: 8px;
+            color: var(--azul);
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        .inicio {
+            background: var(--azul-claro);
+            border-left: 6px solid var(--naranja);
+        }
+
+        .presentacion {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .imagen-proyecto {
+            display: block;
+            width: 100%;
+            min-height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        article {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f7f9fb;
+            border-left: 4px solid var(--naranja);
+            border-radius: 7px;
+        }
+
+        ul.contenido-lista {
+            padding-left: 24px;
+        }
+
+        ul.contenido-lista li {
+            margin-bottom: 9px;
+        }
+
+        .video {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 10px;
+            background: #e8edf2;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contacto a,
+        .repositorio a {
+            color: #145b91;
+            overflow-wrap: anywhere;
+        }
+
+        aside {
+            background: #fff8eb;
+            border-left: 5px solid var(--naranja);
+        }
+
+        footer {
+            padding: 25px 15px;
+            text-align: center;
+            color: var(--blanco);
+            background: #102d49;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        @media (max-width: 720px) {
+            .presentacion {
+                grid-template-columns: 1fr;
+            }
+
+            section,
+            aside {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado principal del proyecto -->
+    <header>
+        <h1>Sistema de Gestión de Ventas</h1>
+        <p>Una propuesta para organizar productos, clientes y ventas de manera sencilla.</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav aria-label="Menú principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#quienes-somos">Quiénes Somos</a></li>
+            <li><a href="#servicios">Servicios o funciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Sección de inicio -->
+        <section id="inicio" class="inicio">
+            <h2>Inicio</h2>
+            <p>
+                Bienvenidos a la presentación de mi proyecto
+                <strong>Sistema de Gestión de Ventas</strong>.
+                Esta propuesta nace de la importancia de mantener organizada
+                la información de un negocio. Su finalidad es mostrar cómo
+                una herramienta digital puede ayudar a llevar un mejor control
+                de los productos, los clientes y las ventas que se realizan
+                diariamente.
+            </p>
+        </section>
+
+        <!-- Sección Quiénes Somos -->
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+
+            <div class="presentacion">
+                <div>
+                    <p>
+                        El Sistema de Gestión de Ventas es un proyecto académico
+                        que tiene como propósito presentar una alternativa sencilla
+                        para organizar las actividades comerciales de un negocio.
+                        La idea principal es facilitar el registro y la consulta
+                        de información relacionada con los productos, los clientes
+                        y las ventas realizadas. De esta manera, se busca que los
+                        datos estén mejor ordenados y sean más fáciles de revisar
+                        cuando se necesiten.
+                    </p>
+
+                    <p>
+                        Este proyecto está pensado como una propuesta que podría
+                        ser útil para pequeños emprendimientos o establecimientos
+                        que desean mejorar la forma en que administran sus
+                        actividades. Contar con información organizada ayuda
+                        a reducir confusiones, ahorrar tiempo y tener una visión
+                        más clara del movimiento del negocio.
+                    </p>
+
+                    <p>
+                        Como estudiante de Desarrollo de Aplicaciones Web, realicé
+                        esta página para continuar practicando los conocimientos
+                        adquiridos sobre HTML y la creación de sitios web.
+                        En la primera actividad elaboré una estructura básica y,
+                        en esta nueva etapa, amplío ese trabajo incorporando
+                        etiquetas semánticas de HTML5, enlaces, imágenes y
+                        contenido multimedia. Así puedo comprender mejor cómo
+                        se organiza una página web completa.
+                    </p>
+                </div>
+
+                <img
+                    class="imagen-proyecto"
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85"
+                    alt="Persona realizando una compra en un establecimiento comercial">
+            </div>
+        </section>
+
+        <!-- Sección de servicios o funciones -->
+        <section id="servicios">
+            <h2>Servicios o funciones principales</h2>
+
+            <p>
+                El proyecto contempla las siguientes funciones como parte
+                de la organización de un negocio:
+            </p>
+
+            <ul class="contenido-lista">
+                <li>
+                    <strong>Registro de productos:</strong>
+                    organizar los nombres, precios y cantidades de los artículos.
+                </li>
+
+                <li>
+                    <strong>Control de inventario:</strong>
+                    consultar las existencias disponibles de cada producto.
+                </li>
+
+                <li>
+                    <strong>Registro de clientes:</strong>
+                    mantener ordenados los datos básicos de los compradores.
+                </li>
+
+                <li>
+                    <strong>Registro de ventas:</strong>
+                    llevar un seguimiento de las operaciones comerciales realizadas.
+                </li>
+
+                <li>
+                    <strong>Consulta de información:</strong>
+                    revisar los datos registrados para conocer el movimiento
+                    del negocio.
+                </li>
+            </ul>
+
+            <article>
+                <h3>¿Por qué es importante este proyecto?</h3>
+
+                <p>
+                    Considero que llevar un control adecuado de las ventas
+                    y los productos es importante porque permite trabajar
+                    con mayor organización. Además, demuestra cómo la tecnología
+                    puede convertirse en un apoyo para las actividades diarias
+                    de un emprendimiento.
+                </p>
+            </article>
+        </section>
+
+        <!-- Sección de contacto -->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+
+            <p>
+                Para realizar consultas o conocer más sobre la presentación
+                de este proyecto académico, se pueden utilizar los siguientes
+                medios de contacto:
+            </p>
+
+            <ul class="contenido-lista">
+                <li>
+                    <strong>Correo electrónico:</strong>
+                    <a href="mailto:rr8378451@gmail.com">
+                        rr8378451@gmail.com
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Teléfono:</strong>
+                    <a href="tel:+593988264471"></a>
+                    +59398826447 
+                </a>
+                </li>
+
+                <li>
+                    <strong>Dirección:</strong>
+                    Piñas-El Oro - Ecuador
+                </li>
+            </ul>
+
+            <p><strong>Redes sociales:</strong></p>
+
+            <ul class="contenido-lista">
+                <li>
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </li>
+            </ul>
+
+            <p>
+                
+            </p>
+        </section>
+
+        <!-- Video relacionado con el proyecto -->
+        <section id="video">
+            <h2>Video relacionado con el proyecto</h2>
+
+            <p>
+                El siguiente video explica cómo organizar un inventario
+                y controlar las existencias de un negocio. Este tema se
+                relaciona con el proyecto porque el control de productos
+                es una parte importante de la gestión de ventas.
+            </p>
+
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/JkwM4NMmY2c"
+                    title="Cómo crear un sistema de gestión en Excel: ventas, inventario y compras"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="repositorio">
+                <small>
+                    Video de referencia:
+                    <a href="https://www.youtube.com/watch?v=JkwM4NMmY2c"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Cómo Crear un Sistema de Gestión en Excel PASO A PASO |
+                        Ventas, Inventario y Compras, de Vision BI.
+                    </a>
+                </small>
+            </p>
+        </section>
+
+        <!-- Información complementaria -->
+        <aside>
+            <h2>Información complementaria</h2>
+
+            <p>
+                <strong>Recomendación:</strong>
+                actualizar los registros de productos y ventas de forma
+                frecuente ayuda a mantener la información ordenada y evitar
+                confusiones.
+            </p>
+
+            <p>
+                <strong>Importancia del inventario:</strong>
+                conocer las cantidades disponibles permite identificar
+                cuándo es necesario reponer productos.
+            </p>
+
+            <p>
+                <strong>Alcance del proyecto:</strong>
+                esta página es una presentación académica del Sistema de
+                Gestión de Ventas. No realiza transacciones, cobros ni
+                registros reales de clientes.
+            </p>
+        </aside>
+
+        <!-- Repositorio del proyecto -->
+        <section class="repositorio">
+            <h2>Repositorio del proyecto</h2>
+
+            <p>
+                En la actividad anterior compartí el archivo del proyecto
+                mediante GitHub. El repositorio es:
+
+                <a href="https://github.com/rosita22-are/DESARROLLODEAPLICACIONESWEB.git"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    DESARROLLODEAPLICACIONESWEB
+                </a>.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p><strong>Estudiante:</strong> Reyes Vasquez Rosa Magdalena</p>
+        <p><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web (A)</p>
+        <p><strong>Área:</strong> Tecnologías de la Información</p>
+        <p><strong>Institución:</strong> Universidad Estatal Amazónica</p>
+        <p>&copy; 2026 - Proyecto académico: Sistema de Gestión de Ventas.</p>
+    </footer>
+
+</body>
+</html>
