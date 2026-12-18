@@ -5,191 +5,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Presentación académica del proyecto Sistema de Gestión de Ventas.">
-    <title>Sistema de Gestión de Ventas | Proyecto académico</title>
+
+    <title>Innovación Digital | Página Web</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Tipografía de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
 
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        :root {
-            --azul: #173b5e;
-            --azul-claro: #eaf2f8;
-            --naranja: #e6a23c;
-            --texto: #293746;
-            --fondo: #f4f7fa;
-            --blanco: #ffffff;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
+        /* Estilos generales */
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            color: var(--texto);
-            background: var(--fondo);
-            line-height: 1.7;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fc;
+            color: #333;
+            margin: 0;
         }
 
-        header {
-            padding: 55px 20px;
+        /* Navegación */
+        .navbar {
+            background-color: #14213d;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: white !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 8px;
+        }
+
+        .nav-link:hover {
+            color: #fca311 !important;
+        }
+
+        /* Inicio */
+        #inicio {
+            background: linear-gradient(135deg, #14213d, #26456e);
+            color: white;
+            padding: 100px 20px;
             text-align: center;
-            color: var(--blanco);
-            background: linear-gradient(135deg, #173b5e, #2d668f);
         }
 
-        header h1 {
-            margin-bottom: 10px;
-            font-size: clamp(2rem, 5vw, 2.8rem);
+        #inicio h1 {
+            font-size: 42px;
+            font-weight: 700;
         }
 
-        header p {
-            max-width: 720px;
-            margin: auto;
-            font-size: 1.05rem;
+        #inicio p {
+            font-size: 18px;
+            margin: 20px auto;
+            max-width: 700px;
         }
 
-        nav {
-            background: #102d49;
-        }
-
-        nav ul {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            padding: 12px;
-            list-style: none;
-        }
-
-        nav a {
-            display: block;
-            padding: 9px 15px;
-            color: var(--blanco);
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        nav a:hover,
-        nav a:focus {
-            color: #182b3d;
-            background: var(--naranja);
-        }
-
-        main {
-            width: min(1100px, 92%);
-            margin: 32px auto;
-        }
-
-        section,
-        aside {
+        /* Títulos */
+        .titulo {
+            color: #14213d;
+            font-weight: 700;
             margin-bottom: 25px;
-            padding: 30px;
-            background: var(--blanco);
-            border-radius: 12px;
-            box-shadow: 0 3px 14px rgba(20, 45, 70, 0.07);
-        }
-
-        h2 {
-            margin-bottom: 15px;
-            color: var(--azul);
-            font-size: 1.7rem;
-        }
-
-        h3 {
-            margin-bottom: 8px;
-            color: var(--azul);
-        }
-
-        p {
-            margin-bottom: 12px;
-        }
-
-        .inicio {
-            background: var(--azul-claro);
-            border-left: 6px solid var(--naranja);
-        }
-
-        .presentacion {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr;
-            gap: 25px;
-            align-items: center;
-        }
-
-        .imagen-proyecto {
-            display: block;
-            width: 100%;
-            min-height: 220px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        article {
-            margin-top: 20px;
-            padding: 20px;
-            background: #f7f9fb;
-            border-left: 4px solid var(--naranja);
-            border-radius: 7px;
-        }
-
-        ul.contenido-lista {
-            padding-left: 24px;
-        }
-
-        ul.contenido-lista li {
-            margin-bottom: 9px;
-        }
-
-        .video {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            overflow: hidden;
-            border-radius: 10px;
-            background: #e8edf2;
-        }
-
-        .video iframe {
-            width: 100%;
-            height: 100%;
-            border: 0;
-        }
-
-        .contacto a,
-        .repositorio a {
-            color: #145b91;
-            overflow-wrap: anywhere;
-        }
-
-        aside {
-            background: #fff8eb;
-            border-left: 5px solid var(--naranja);
-        }
-
-        footer {
-            padding: 25px 15px;
             text-align: center;
-            color: var(--blanco);
-            background: #102d49;
         }
 
-        footer p {
-            margin: 4px 0;
+        /* Secciones */
+        section {
+            padding: 65px 0;
         }
 
-        @media (max-width: 720px) {
-            .presentacion {
-                grid-template-columns: 1fr;
+        /* Imágenes */
+        .imagen-nosotros {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Tarjetas */
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card-title {
+            color: #14213d;
+            font-weight: 600;
+        }
+
+        /* Botones */
+        .btn-principal {
+            background-color: #fca311;
+            color: #14213d;
+            border: none;
+            padding: 12px 25px;
+            font-weight: 600;
+            border-radius: 25px;
+        }
+
+        .btn-principal:hover {
+            background-color: #e89500;
+            color: white;
+        }
+
+        /* Formulario */
+        .form-control {
+            border-radius: 8px;
+            padding: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #14213d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #fca311;
+            text-decoration: none;
+        }
+
+        /* Adaptación para celulares */
+        @media (max-width: 576px) {
+            #inicio {
+                padding: 65px 15px;
             }
 
-            section,
-            aside {
-                padding: 22px;
+            #inicio h1 {
+                font-size: 30px;
+            }
+
+            #inicio p {
+                font-size: 15px;
+            }
+
+            section {
+                padding: 45px 15px;
             }
         }
     </style>
@@ -197,274 +160,336 @@
 
 <body>
 
-    <!-- Encabezado principal del proyecto -->
+    <!-- ENCABEZADO Y MENÚ -->
     <header>
-        <h1>Sistema de Gestión de Ventas</h1>
-        <p>Una propuesta para organizar productos, clientes y ventas de manera sencilla.</p>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="#inicio">
+                    Innovación Digital
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menú de navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Quiénes Somos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
-    <!-- Menú de navegación -->
-    <nav aria-label="Menú principal">
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#quienes-somos">Quiénes Somos</a></li>
-            <li><a href="#servicios">Servicios o funciones</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
-
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
 
-        <!-- Sección de inicio -->
-        <section id="inicio" class="inicio">
-            <h2>Inicio</h2>
-            <p>
-                Bienvenidos a la presentación de mi proyecto
-                <strong>Sistema de Gestión de Ventas</strong>.
-                Esta propuesta nace de la importancia de mantener organizada
-                la información de un negocio. Su finalidad es mostrar cómo
-                una herramienta digital puede ayudar a llevar un mejor control
-                de los productos, los clientes y las ventas que se realizan
-                diariamente.
-            </p>
-        </section>
+        <!-- INICIO -->
+        <section id="inicio">
+            <div class="container">
 
-        <!-- Sección Quiénes Somos -->
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-
-            <div class="presentacion">
-                <div>
-                    <p>
-                        El Sistema de Gestión de Ventas es un proyecto académico
-                        que tiene como propósito presentar una alternativa sencilla
-                        para organizar las actividades comerciales de un negocio.
-                        La idea principal es facilitar el registro y la consulta
-                        de información relacionada con los productos, los clientes
-                        y las ventas realizadas. De esta manera, se busca que los
-                        datos estén mejor ordenados y sean más fáciles de revisar
-                        cuando se necesiten.
-                    </p>
-
-                    <p>
-                        Este proyecto está pensado como una propuesta que podría
-                        ser útil para pequeños emprendimientos o establecimientos
-                        que desean mejorar la forma en que administran sus
-                        actividades. Contar con información organizada ayuda
-                        a reducir confusiones, ahorrar tiempo y tener una visión
-                        más clara del movimiento del negocio.
-                    </p>
-
-                    <p>
-                        Como estudiante de Desarrollo de Aplicaciones Web, realicé
-                        esta página para continuar practicando los conocimientos
-                        adquiridos sobre HTML y la creación de sitios web.
-                        En la primera actividad elaboré una estructura básica y,
-                        en esta nueva etapa, amplío ese trabajo incorporando
-                        etiquetas semánticas de HTML5, enlaces, imágenes y
-                        contenido multimedia. Así puedo comprender mejor cómo
-                        se organiza una página web completa.
-                    </p>
-                </div>
-
-                <img
-                    class="imagen-proyecto"
-                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85"
-                    alt="Persona realizando una compra en un establecimiento comercial">
-            </div>
-        </section>
-
-        <!-- Sección de servicios o funciones -->
-        <section id="servicios">
-            <h2>Servicios o funciones principales</h2>
-
-            <p>
-                El proyecto contempla las siguientes funciones como parte
-                de la organización de un negocio:
-            </p>
-
-            <ul class="contenido-lista">
-                <li>
-                    <strong>Registro de productos:</strong>
-                    organizar los nombres, precios y cantidades de los artículos.
-                </li>
-
-                <li>
-                    <strong>Control de inventario:</strong>
-                    consultar las existencias disponibles de cada producto.
-                </li>
-
-                <li>
-                    <strong>Registro de clientes:</strong>
-                    mantener ordenados los datos básicos de los compradores.
-                </li>
-
-                <li>
-                    <strong>Registro de ventas:</strong>
-                    llevar un seguimiento de las operaciones comerciales realizadas.
-                </li>
-
-                <li>
-                    <strong>Consulta de información:</strong>
-                    revisar los datos registrados para conocer el movimiento
-                    del negocio.
-                </li>
-            </ul>
-
-            <article>
-                <h3>¿Por qué es importante este proyecto?</h3>
+                <h1>Bienvenidos a Innovación Digital</h1>
 
                 <p>
-                    Considero que llevar un control adecuado de las ventas
-                    y los productos es importante porque permite trabajar
-                    con mayor organización. Además, demuestra cómo la tecnología
-                    puede convertirse en un apoyo para las actividades diarias
-                    de un emprendimiento.
+                    Creemos que la tecnología puede hacer más fáciles
+                    nuestras actividades diarias. Por eso, trabajamos
+                    para ofrecer soluciones digitales creativas,
+                    prácticas y adaptadas a las necesidades de cada persona.
                 </p>
-            </article>
-        </section>
 
-        <!-- Sección de contacto -->
-        <section id="contacto" class="contacto">
-            <h2>Contacto</h2>
-
-            <p>
-                Para realizar consultas o conocer más sobre la presentación
-                de este proyecto académico, se pueden utilizar los siguientes
-                medios de contacto:
-            </p>
-
-            <ul class="contenido-lista">
-                <li>
-                    <strong>Correo electrónico:</strong>
-                    <a href="mailto:rr8378451@gmail.com">
-                        rr8378451@gmail.com
-                    </a>
-                </li>
-
-                <li>
-                    <strong>Teléfono:</strong>
-                    <a href="tel:+593988264471"></a>
-                    +59398826447 
+                <a href="#servicios" class="btn btn-principal mt-3">
+                    Conoce nuestros servicios
                 </a>
-                </li>
 
-                <li>
-                    <strong>Dirección:</strong>
-                    Piñas-El Oro - Ecuador
-                </li>
-            </ul>
-
-            <p><strong>Redes sociales:</strong></p>
-
-            <ul class="contenido-lista">
-                <li>
-                    <a href="https://www.facebook.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Facebook
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.instagram.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Instagram
-                    </a>
-                </li>
-            </ul>
-
-            <p>
-                
-            </p>
-        </section>
-
-        <!-- Video relacionado con el proyecto -->
-        <section id="video">
-            <h2>Video relacionado con el proyecto</h2>
-
-            <p>
-                El siguiente video explica cómo organizar un inventario
-                y controlar las existencias de un negocio. Este tema se
-                relaciona con el proyecto porque el control de productos
-                es una parte importante de la gestión de ventas.
-            </p>
-
-            <div class="video">
-                <iframe
-                    src="https://www.youtube.com/embed/JkwM4NMmY2c"
-                    title="Cómo crear un sistema de gestión en Excel: ventas, inventario y compras"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
             </div>
-
-            <p class="repositorio">
-                <small>
-                    Video de referencia:
-                    <a href="https://www.youtube.com/watch?v=JkwM4NMmY2c"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Cómo Crear un Sistema de Gestión en Excel PASO A PASO |
-                        Ventas, Inventario y Compras, de Vision BI.
-                    </a>
-                </small>
-            </p>
         </section>
 
-        <!-- Información complementaria -->
-        <aside>
-            <h2>Información complementaria</h2>
+        <!-- QUIÉNES SOMOS -->
+        <section id="nosotros">
+            <div class="container">
 
-            <p>
-                <strong>Recomendación:</strong>
-                actualizar los registros de productos y ventas de forma
-                frecuente ayuda a mantener la información ordenada y evitar
-                confusiones.
-            </p>
+                <h2 class="titulo">¿Quiénes Somos?</h2>
 
-            <p>
-                <strong>Importancia del inventario:</strong>
-                conocer las cantidades disponibles permite identificar
-                cuándo es necesario reponer productos.
-            </p>
+                <div class="row align-items-center g-4">
 
+                    <div class="col-md-6">
+                        <img
+                            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900"
+                            alt="Equipo de trabajo colaborando en un proyecto"
+                            class="img-fluid imagen-nosotros">
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <h3>Conoce un poco sobre nosotros</h3>
+
+                        <p>
+                            Somos un proyecto enfocado en el mundo de la
+                            tecnología y la innovación digital. Nuestro
+                            propósito es brindar alternativas que ayuden
+                            a las personas y pequeños negocios a aprovechar
+                            mejor las herramientas tecnológicas.
+                        </p>
+
+                        <p>
+                            Nos caracterizamos por la responsabilidad,
+                            la creatividad y el compromiso. Consideramos
+                            que cada proyecto es una oportunidad para
+                            aprender, crecer y ofrecer algo de valor.
+                        </p>
+
+                        <a href="#contacto" class="btn btn-primary">
+                            Contáctanos
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="bg-light">
+            <div class="container">
+
+                <h2 class="titulo">Nuestros Servicios</h2>
+
+                <p class="text-center mb-5">
+                    Ofrecemos diferentes alternativas para ayudar
+                    a mejorar la presencia digital y facilitar
+                    el trabajo de nuestros clientes.
+                </p>
+
+                <div class="row g-4">
+
+                    <article class="col-md-4">
+                        <div class="card p-3">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title">
+                                    Diseño Web
+                                </h5>
+
+                                <p class="card-text">
+                                    Creamos páginas web atractivas,
+                                    organizadas y adaptables a
+                                    diferentes dispositivos.
+                                </p>
+
+                                <a href="#contacto"
+                                   class="btn btn-outline-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4">
+                        <div class="card p-3">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title">
+                                    Marketing Digital
+                                </h5>
+
+                                <p class="card-text">
+                                    Ayudamos a mejorar la presencia
+                                    de los negocios mediante estrategias
+                                    y herramientas digitales.
+                                </p>
+
+                                <a href="#contacto"
+                                   class="btn btn-outline-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-md-4">
+                        <div class="card p-3">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title">
+                                    Soporte Tecnológico
+                                </h5>
+
+                                <p class="card-text">
+                                    Brindamos orientación para resolver
+                                    problemas básicos y aprovechar
+                                    mejor la tecnología.
+                                </p>
+
+                                <a href="#contacto"
+                                   class="btn btn-outline-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <div class="container">
+
+                <h2 class="titulo">Contáctanos</h2>
+
+                <p class="text-center mb-4">
+                    ¿Tienes alguna pregunta o necesitas información?
+                    Escríbenos. Estaremos encantados de atenderte.
+                </p>
+
+                <div class="row justify-content-center">
+
+                    <div class="col-md-8">
+
+                        <form action="mailto:contacto@innovaciondigital.com"
+                              method="post"
+                              enctype="text/plain">
+
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">
+                                    Nombre completo
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="nombre"
+                                       name="nombre"
+                                       placeholder="Escribe tu nombre"
+                                       required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">
+                                    Correo electrónico
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="correo"
+                                       name="correo"
+                                       placeholder="ejemplo@correo.com"
+                                       required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">
+                                    Asunto
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="asunto"
+                                       name="asunto"
+                                       placeholder="Motivo de tu mensaje"
+                                       required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">
+                                    Mensaje
+                                </label>
+
+                                <textarea class="form-control"
+                                          id="mensaje"
+                                          name="mensaje"
+                                          rows="5"
+                                          placeholder="Escribe tu mensaje aquí..."
+                                          required></textarea>
+                            </div>
+
+                            <div class="text-center">
+                                <button type="submit"
+                                        class="btn btn-primary px-5">
+                                    Enviar mensaje
+                                </button>
+                            </div>
+
+                        </form>
+
+                        <div class="text-center mt-4">
+                            <p>
+                                También puedes comunicarte con nosotros:
+                            </p>
+
+                            <a href="mailto:contacto@innovaciondigital.com"
+                               class="btn btn-outline-dark m-2">
+                                Correo electrónico
+                                rr8378451@gmail.com 
+                            </a>
+
+                            <a href="https://www.facebook.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-outline-primary m-2">
+                                Facebook
+                                
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTENIDO COMPLEMENTARIO -->
+        <aside class="container text-center p-3 mb-4">
+            <h4>La tecnología nos conecta con nuevas oportunidades</h4>
             <p>
-                <strong>Alcance del proyecto:</strong>
-                esta página es una presentación académica del Sistema de
-                Gestión de Ventas. No realiza transacciones, cobros ni
-                registros reales de clientes.
+                Seguimos aprendiendo e innovando para construir
+                un futuro con más posibilidades.
             </p>
         </aside>
 
-        <!-- Repositorio del proyecto -->
-        <section class="repositorio">
-            <h2>Repositorio del proyecto</h2>
-
-            <p>
-                En la actividad anterior compartí el archivo del proyecto
-                mediante GitHub. El repositorio es:
-
-                <a href="https://github.com/rosita22-are/DESARROLLODEAPLICACIONESWEB.git"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    DESARROLLODEAPLICACIONESWEB
-                </a>.
-            </p>
-        </section>
-
     </main>
 
-    <!-- Pie de página -->
+    <!-- PIE DE PÁGINA -->
     <footer>
-        <p><strong>Estudiante:</strong> Reyes Vasquez Rosa Magdalena</p>
-        <p><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web (A)</p>
-        <p><strong>Área:</strong> Tecnologías de la Información</p>
-        <p><strong>Institución:</strong> Universidad Estatal Amazónica</p>
-        <p>&copy; 2026 - Proyecto académico: Sistema de Gestión de Ventas.</p>
+        <p class="mb-1">
+            &copy; 2026 Innovación Digital. Todos los derechos reservados.
+        </p>
+
+        <p class="mb-0">
+            Diseñado con dedicación utilizando HTML5, CSS3 y Bootstrap.
+        </p>
     </footer>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
 
 </body>
 </html>
